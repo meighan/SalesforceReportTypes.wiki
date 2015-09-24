@@ -1,4 +1,8 @@
 ###Forecasting###
+
+Click for the Collaborative Forecasting Report Type [sandbox package install](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1a0000001vyN).  I highly recommend installing into the sandbox first.<br>
+Click for the [production package install] (https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1a0000001vyN) if want to install into Production.  Please make sure you test first in the sandbox.
+
 |**Report**|**Objects**|
 |----------|------------|
 |Items | Forecast Item, Item Owner |
